@@ -86,7 +86,7 @@ To integrate the built IECore library into your application:
     };
     ```
 
-## Example
+## Code Example
 
 You can find this same example file here [IECoreExample](https://github.com/mozahzah/IECore/master/Examples/main.cpp)
 
