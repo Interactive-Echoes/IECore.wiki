@@ -1,5 +1,3 @@
-# Installing Glfw
-
 ## Windows
 
 The best way to download GLFW3 on Windows is to use vcpkg. Follow these steps:
