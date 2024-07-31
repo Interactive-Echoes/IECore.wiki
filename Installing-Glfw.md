@@ -18,8 +18,8 @@ The best way to download GLFW3 on Windows is to use vcpkg. Follow these steps:
 
 Once installed, CMake will be able to locate the required variables from vcpkg.
 
-[!IMPORTANT]
-Make sure VCPKG_ROOT is defined correctly. If the above command returns a valid path, the environment variable is set properly.
+> [!IMPORTANT]
+> Make sure VCPKG_ROOT is defined correctly. If the above command returns a valid path, the environment variable is set properly.
 
 ## macOS
 
