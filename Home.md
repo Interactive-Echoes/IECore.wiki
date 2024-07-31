@@ -11,7 +11,7 @@
 **IECore** is a open-source library designed for Windows and macOS applications that leverages ImGui as its user interface. The library includes an abstracted renderer class, robust logging and assertion features, as well as useful utilities and ImGui extension logic.  
 Currently, only Vulkan is implemented as a rendering backend, but support for additional backends will be added in the future.
 
-## Getting Started
+## Prerequisites
 
 ### Installing Vulkan
 
@@ -34,7 +34,7 @@ If this command runs successfully, then Vulkan is properly installed and you are
 
 In addition to vulkan, you need to have GLFW3 installed. For GLFW3, visit the installing GLFW [here](https://github.com/mozahzah/IECore/wiki/Installing-Glfw) to download and set up the library. Ensure you follow the installation instructions for your operating system to properly integrate GLFW3 with your development environment.
 
-### Compiling IECore
+## Getting Started
 
 Launch your preferred terminal and navigate to a empty working directory.  
 Clone IECore to the working directory. 
