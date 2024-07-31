@@ -122,7 +122,7 @@ Additionally, provide a getter for easy access to the renderer instance.
 
 Create an `OnPreFrameRender()` function that will serve as the entry point for the app's logic. Optionally, you can include an `OnPostFrameRender()` function.
 
-#### Code:
+**Code:**
 ```cpp
 #include "IECore.h"
 
@@ -182,7 +182,7 @@ Inside the while loop we must do the following:
     Renderer.PresentFrame();
     ```
 
-#### Code:
+**Code:**
 ```cpp
 int main()
 {
