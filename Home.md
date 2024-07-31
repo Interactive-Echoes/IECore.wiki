@@ -122,9 +122,9 @@ private:
 };
 ```
 
-## Initializing and Using IECore
+### Initializing and Using IECore
 
-### Main Function Setup
+#### Main Function Setup
 In your main function or entry point, ensure you:
 
 1. Initialize IERenderer via `IERenderer::Initialize()`.
@@ -133,7 +133,7 @@ In your main function or entry point, ensure you:
 
 Now you are ready to start your application's main loop.
 
-### Main Loop Breakdown:
+#### Main Loop Breakdown:
 The while loop can loop on whether the app is running using `IERenderer::IsAppRunning()`. 
 
 Inside the while loop we must do the following:
