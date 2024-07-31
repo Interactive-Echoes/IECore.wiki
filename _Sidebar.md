@@ -6,7 +6,7 @@
 
 ***
 
-### [IE Core Documentation](https://github.com/mozahzah/IECore/wiki/IECore-Documentation)  
+### [API Reference](https://github.com/mozahzah/IECore/wiki/IECore-Documentation)  
 
 ***
 
