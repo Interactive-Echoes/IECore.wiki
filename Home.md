@@ -88,7 +88,7 @@ To integrate the built IECore library into your application:
 
 ## Code Example
 
-You can find this same example file here [IECoreExample](https://github.com/mozahzah/IECore/master/Examples/main.cpp)
+You can find this same example file here [IECoreExample](https://github.com/mozahzah/IECore/blob/master/Examples/main.cpp)
 
 ### Simple Demo App Class
 In a simple demo app class, ensure that you instantiate `IERenderer`. In this example, we use `IERenderer_Vulkan`.  
