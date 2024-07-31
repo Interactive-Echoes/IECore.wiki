@@ -6,4 +6,4 @@
 </picture>
 </p>
 
-# IECore Documentation
+# Welcome to the IECore Documentation Resource
