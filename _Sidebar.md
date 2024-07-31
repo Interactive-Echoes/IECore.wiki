@@ -11,6 +11,5 @@
 
 ***
 
-## Additional Ressources
-* [Installing Vulkan](https://github.com/mozahzah/IECore/wiki/Installing-Vulkan)  
+## Additional Resources
 * [Installing Glfw](https://github.com/mozahzah/IECore/wiki/Installing-Glfw)  
