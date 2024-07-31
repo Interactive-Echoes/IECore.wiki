@@ -13,6 +13,29 @@ Currently, only Vulkan is implemented as a rendering backend, but support for ad
 
 ## Getting Started
 
+### Installing Vulkan
+
+To compile IECore, the Vulkan SDK must be installed. For Windows and macOS, visit the LunarG Vulkan SDK Getting Started website [here](https://vulkan.lunarg.com/doc/sdk). Make sure to select your current operating system from the options provided on the site.
+
+> [!NOTE] 
+> You only need to install the Core Vulkan Library. No other components are required. 
+
+Test if Vulkan is Properly Installed:
+To test the installation, open PowerShell and run the following command: 
+```bat
+vulkaninfo
+```
+If this command runs successfully, then Vulkan is properly installed and you are good to go.
+
+> [!IMPORTANT]
+> After the installation is complete, ensure that the Vulkan SDK bin directory is added to the PATH system environment variable. Additionally, make sure that the VK_SDK_PATH and VULKAN_SDK environment variables are properly defined.
+
+### Installing GLFW3
+
+In addition to vulkan, you need to have GLFW3 installed. For GLFW3, visit the installing GLFW [here](https://github.com/mozahzah/IECore/wiki/Installing-Glfw) to download and set up the library. Ensure you follow the installation instructions for your operating system to properly integrate GLFW3 with your development environment.
+
+### Compiling IECore
+
 Launch your preferred terminal and navigate to a empty working directory.  
 Clone IECore to the working directory. 
 ```bat   

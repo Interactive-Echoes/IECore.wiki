@@ -23,3 +23,21 @@ Once installed, CMake will be able to locate the required variables from vcpkg.
 
 ## macOS
 
+The best way to download GLFW3 on macOS is to use the homebrew package manager.
+
+> [!NOTE]
+> To install homebrew open a terminal and run: 
+> ```
+> /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+> ```
+
+With brew installed run:
+```bat
+brew install glfw
+```
+
+Make sure the PATH is set correctly and includes the GLFW binaries and header files. To verify that GLFW3 is installed correctly and that the PATH is set properly, you can check for GLFW3 header files and libraries with the following command:
+
+```bat
+brew info glfw
+```
