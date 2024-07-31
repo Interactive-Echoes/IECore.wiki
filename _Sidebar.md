@@ -2,7 +2,7 @@
 
 ### [Home](https://github.com/mozahzah/IECore/wiki/Home) 
 * [Getting Started](https://github.com/mozahzah/IECore/wiki#getting-started)  
-* [Code Example](https://github.com/mozahzah/IECore/wiki#getting-started)  
+* [Code Example](https://github.com/mozahzah/IECore/wiki#code-example)  
 ### [IE Core Documentation](https://github.com/mozahzah/IECore/wiki/IECore-Documentation)  
 
 # Additional Ressources
