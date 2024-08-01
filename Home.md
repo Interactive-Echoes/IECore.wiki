@@ -67,9 +67,11 @@ IECore uses CMake as its build system. To get started, ensure you have CMake ins
     After building, you can find the executable and library dependencies in the `./build/bin` directory including `IECore.dll`.
 
 4. **Run the Example:**  
-    Locate and double-click `IECoreExample.exe` in the `./build/bin/Debug/` directory or run 
+    Locate and double-click `IECoreExample.exe` in the `./build/bin/` or `./build/bin/<config>` directory or run 
     ```bat
-    ./build/bin/Debug/IECoreExample.exe
+    ./build/bin/IECoreExample.exe
+    :: ./build/bin/Debug/IECoreExample.exe
+    :: ./build/bin/Release/IECoreExample.exe
     ``` 
     to verify that the window and ImGui demo window are working correctly.
 
