@@ -50,7 +50,7 @@ IECore uses CMake as its build system. To get started, ensure you have CMake ins
 
 1. **Make sure IECore and all of its submodules are synced:**  
     ```bat
-    git submodule update --init .
+    git submodule update --init --recursive .
     git pull --recurse
     ```
 
