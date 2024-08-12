@@ -36,6 +36,10 @@ If this command runs successfully, then Vulkan is properly installed and you are
 
 In addition to vulkan, you need to have GLFW3 installed. For GLFW3, visit the installing GLFW [here](https://github.com/mozahzah/IECore/wiki/Installing-Glfw) to download and set up the library. Ensure you follow the installation instructions for your operating system to properly integrate GLFW3 with your development environment.
 
+### Installing Freetype
+
+In addition you need to install freetype. For Freetype, visit the installing Freetype [here](https://github.com/mozahzah/IECore/wiki/Installing-Freetype) to download and set up the library. Ensure you follow the installation instructions for your operating system to properly integrate Freetype with your development environment.
+
 ***
 
 ## Getting Started
