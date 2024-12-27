@@ -3,4 +3,4 @@
 
 ***
 
-Copyright © 2024 Interactive Echoes. All rights reserved.
+Copyright © Interactive Echoes. All rights reserved.
