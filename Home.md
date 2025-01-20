@@ -95,6 +95,7 @@ To integrate the built IECore library into your application:
     ```cmake
     add_subdirectory(<path_to_IEcore>)
     # Example: add_subdirectory(ThirdParty/IEcore)
+    target_link_libraries(<your-target> PUBLIC IECore)
     ```
     Alternatively, you can link against the DLL using other methods if preferred.
 
