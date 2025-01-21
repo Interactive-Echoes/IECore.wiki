@@ -2,13 +2,13 @@
 
 FreeType is available via the apt package manager. To install it, follow these steps:
 
-1. Install GLFW3 Using apt
+1. Install GLFW3 using apt:
      * Open your terminal and run the following command:
        ```bat
        sudo apt install libfreetype6 libfreetype6-dev
        ```
-2. Verify Installation
-     * Run
+2. Verify Installation:
+     * Run:
        ```bat
        dpkg -l | grep libfreetype
        ```
@@ -17,7 +17,7 @@ FreeType is available via the apt package manager. To install it, follow these s
 
 The best way to download Freetype on Windows is to use vcpkg. Follow these steps:
 
-1. Install Freetype Using vcpkg:
+1. Install Freetype using vcpkg:
     * Open PowerShell and run the following command: 
         ```bat
         vcpkg install freetype
@@ -44,13 +44,17 @@ The best way to download Freetype on macOS is to use the homebrew package manage
 > /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 > ```
 
-With brew installed run:
-```bat
-brew install freetype
-```
+1. Install Freetype using homebrew:
+     * Open your terminal and run the following command:
+       ```bat
+       brew install freetype
+       ```
 
-Make sure the PATH is set correctly and includes the freetype binaries and header files. To verify that freetype is installed correctly and that the PATH is set properly, you can check for freetype header files and libraries with the following command:
+2. Verify Installation:
+     * Run:
+       ```bat
+       brew info freetype
+       ```
 
-```bat
-brew info freetype
-```
+> [!IMPORTANT]
+> Make sure the PATH environment variable is set correctly and includes the GLFW binaries and header files.
