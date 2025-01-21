@@ -1,3 +1,18 @@
+## Linux
+
+FreeType is available via the apt package manager. To install it, follow these steps:
+
+1. Install GLFW3 Using apt
+     * Open your terminal and run the following command:
+       ```bat
+       sudo apt install libfreetype6 libfreetype6-dev
+       ```
+2. Verify Installation
+     * Run
+       ```bat
+       dpkg -l | grep libfreetype
+       ```
+
 ## Windows
 
 The best way to download Freetype on Windows is to use vcpkg. Follow these steps:
