@@ -1,3 +1,16 @@
+## Linux
+
+1. Install GLFW3 Using apt
+     * Open your terminal and run the following command:
+       ```bat
+       sudo apt install libglfw3 libglfw3-dev
+       ```
+2. Verify Installation
+     * Run
+       ```bat
+       dpkg -l | grep libglfw
+       ```
+
 ## Windows
 
 The best way to download GLFW3 on Windows is to use vcpkg. Follow these steps:
