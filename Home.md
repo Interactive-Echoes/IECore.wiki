@@ -17,7 +17,7 @@ Currently, only Vulkan is implemented as a rendering backend, but support for ad
 
 ### Installing Vulkan
 
-To compile IECore, the Vulkan SDK must be installed. For Windows and macOS, visit the LunarG Vulkan SDK Getting Started website [here](https://vulkan.lunarg.com/doc/sdk). Make sure to select your current operating system from the options provided on the site.
+To compile IECore, the Vulkan SDK must be installed. For Windows and macOS, visit the LunarG Vulkan SDK Getting Started website [here](https://vulkan.lunarg.com/sdk/home). Make sure to select your current operating system from the options provided on the site.
 
 > [!NOTE] 
 > You only need to install the Core Vulkan Library. No other components are required. 
