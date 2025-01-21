@@ -1,12 +1,14 @@
 ## Linux
 
-1. Install GLFW3 Using apt
+GLFW3 is available through the apt package manager. To install it, follow these steps:
+
+1. Install GLFW3 using apt:
      * Open your terminal and run the following command:
        ```bat
        sudo apt install libglfw3 libglfw3-dev
        ```
-2. Verify Installation
-     * Run
+2. Verify Installation:
+     * Run:
        ```bat
        dpkg -l | grep libglfw
        ```
@@ -15,7 +17,7 @@
 
 The best way to download GLFW3 on Windows is to use vcpkg. Follow these steps:
 
-1. Install GLFW3 Using vcpkg:
+1. Install GLFW3 using vcpkg:
     * Open PowerShell and run the following command: 
         ```bat
         vcpkg install glfw3
@@ -42,13 +44,17 @@ The best way to download GLFW3 on macOS is to use the homebrew package manager.
 > /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 > ```
 
-With brew installed run:
-```bat
-brew install glfw
-```
+1. Install GLFW3 using homebrew:
+     * Open your terminal and run the following command:
+       ```bat
+       brew install glfw
+       ```
 
-Make sure the PATH is set correctly and includes the GLFW binaries and header files. To verify that GLFW3 is installed correctly and that the PATH is set properly, you can check for GLFW3 header files and libraries with the following command:
+2. Verify Installation:
+     * Run:
+       ```bat
+       brew info glfw
+       ```
 
-```bat
-brew info glfw
-```
+> [!IMPORTANT]
+> Make sure the PATH environment variable is set correctly and includes the GLFW binaries and header files.
