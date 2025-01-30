@@ -1,16 +1,25 @@
 ## Linux
 
-GLFW3 is available through the apt package manager. To install it, follow these steps:
+GLFW3 is available through the apt and dnf package manager. To install it, follow these steps:
 
-1. Install GLFW3 using apt:
-     * Open your terminal and run the following command:
+1. Install GLFW3:   
+     * Using apt:
        ```bat
        sudo apt install libglfw3 libglfw3-dev
        ```
-2. Verify Installation:
-     * Run:
+     * Using dnf:
+       ```bat
+       sudo dnf install glfw-devel
+       ```   
+
+2. Verify Installation:  
+     * Using apt:
        ```bat
        dpkg -l | grep libglfw
+       ```
+     * Using dnf:
+       ```bat
+       dnf list --installed glfw-devel
        ```
 
 ## Windows
