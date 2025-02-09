@@ -32,13 +32,11 @@ If this command runs successfully, then Vulkan is properly installed and you are
 > [!IMPORTANT]
 > After the installation is complete, ensure that the Vulkan SDK bin directory is added to the PATH system environment variable. Additionally, make sure that the VK_SDK_PATH and VULKAN_SDK environment variables are properly defined.
 
-### Installing GLFW3
+### Setting Up Dependencies
 
-In addition to vulkan, you need to have GLFW3 installed. For GLFW3, visit the installing GLFW [here](https://github.com/Interactive-Echoes/IECore/wiki/Installing-Glfw) to download and set up the library. Ensure you follow the installation instructions for your operating system to properly integrate GLFW3 with your development environment.
-
-### Installing Freetype
-
-In addition you need to install freetype. For Freetype, visit the installing Freetype [here](https://github.com/Interactive-Echoes/IECore/wiki/Installing-Freetype) to download and set up the library. Ensure you follow the installation instructions for your operating system to properly integrate Freetype with your development environment.
+- [Linux Setup Guide](https://github.com/Interactive-Echoes/IECore/wiki/Linux)  
+- [macOS Setup Guide](https://github.com/Interactive-Echoes/IECore/wiki/macOS)  
+- [Windows Setup Guide](https://github.com/Interactive-Echoes/IECore/wiki/Windows)  
 
 ***
 
