@@ -66,14 +66,14 @@ IECore uses CMake as its build system. To get started, ensure you have CMake ins
     ```bat
     cmake --build ./build
     ```
-    After building, you can find the executable and library dependencies in the `./build/bin` directory including `IECore.dll`.
+    After building, you can find the executable and library dependencies in the `./build/bin` directory including `IECore`.
 
 4. **Run the Example:**  
-    Locate and double-click `IECoreExample.exe` in the `./build/bin/` or `./build/bin/<config>` directory or run 
+    Locate and double-click `IECoreExample` in the `./build/bin/` or `./build/bin/<config>` directory or run 
     ```bat
-    ./build/bin/IECoreExample.exe
-    :: ./build/bin/Debug/IECoreExample.exe
-    :: ./build/bin/Release/IECoreExample.exe
+    ./build/bin/IECoreExample
+    :: ./build/bin/Debug/IECoreExample
+    :: ./build/bin/Release/IECoreExample
     ``` 
     to verify that the window and ImGui demo window are working correctly.
 
@@ -95,10 +95,10 @@ To integrate the built IECore library into your application:
     # Example: add_subdirectory(ThirdParty/IEcore)
     target_link_libraries(<your-target> PUBLIC IECore)
     ```
-    Alternatively, you can link against the DLL using other methods if preferred.
+    Alternatively, you can link against the library using other methods if preferred.
 
 3. **Build IECore:**  
-    Make sure `IECore.dll` and `IECore.lib` are in the expected directories
+    Make sure `IECore` is in the expected directory.
 
 3. **Verify Integration:**  
     Add IECore directory to your includes
