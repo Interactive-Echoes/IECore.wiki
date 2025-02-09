@@ -85,7 +85,7 @@ To integrate the built IECore library into your application:
     Add the IECore directory to your application's project directory or if your application is using Git simply call:
     ```bat
     git submodule add https://github.com/Interactive-Echoes/IECore.git ThirdParty/IEcore
-    git submodule init .
+    git submodule update --init --recursive
     ```
 
 2. **Update `CMakeLists.txt`:**  
