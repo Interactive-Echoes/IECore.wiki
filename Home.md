@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/mozahzah/IECore/raw/master/Resources/IE-Brand-Kit/IE-Logo-Alt-NoBg.png">
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/mozahzah/IECore/raw/master/Resources/IE-Brand-Kit/IE-Logo-NoBg.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/Interactive-Echoes/IECore/raw/master/Resources/IE-Brand-Kit/IE-Logo-Alt-NoBg.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Interactive-Echoes/IECore/raw/master/Resources/IE-Brand-Kit/IE-Logo-NoBg.png">
   <img alt="IELogo" width="128">
   </picture>
 </div>
@@ -34,11 +34,11 @@ If this command runs successfully, then Vulkan is properly installed and you are
 
 ### Installing GLFW3
 
-In addition to vulkan, you need to have GLFW3 installed. For GLFW3, visit the installing GLFW [here](https://github.com/mozahzah/IECore/wiki/Installing-Glfw) to download and set up the library. Ensure you follow the installation instructions for your operating system to properly integrate GLFW3 with your development environment.
+In addition to vulkan, you need to have GLFW3 installed. For GLFW3, visit the installing GLFW [here](https://github.com/Interactive-Echoes/IECore/wiki/Installing-Glfw) to download and set up the library. Ensure you follow the installation instructions for your operating system to properly integrate GLFW3 with your development environment.
 
 ### Installing Freetype
 
-In addition you need to install freetype. For Freetype, visit the installing Freetype [here](https://github.com/mozahzah/IECore/wiki/Installing-Freetype) to download and set up the library. Ensure you follow the installation instructions for your operating system to properly integrate Freetype with your development environment.
+In addition you need to install freetype. For Freetype, visit the installing Freetype [here](https://github.com/Interactive-Echoes/IECore/wiki/Installing-Freetype) to download and set up the library. Ensure you follow the installation instructions for your operating system to properly integrate Freetype with your development environment.
 
 ***
 
@@ -47,7 +47,7 @@ In addition you need to install freetype. For Freetype, visit the installing Fre
 Launch your preferred terminal and navigate to a empty working directory.  
 Clone IECore to the working directory. 
 ```bat   
-git clone https://github.com/mozahzah/IECore.git
+git clone https://github.com/Interactive-Echoes/IECore.git
 cd IECore
 ```
 IECore uses CMake as its build system. To get started, ensure you have CMake installed and follow these steps:
@@ -86,7 +86,7 @@ To integrate the built IECore library into your application:
 1. **Include IECore in Your Project:**  
     Add the IECore directory to your application's project directory or if your application is using Git simply call:
     ```bat
-    git submodule add https://github.com/mozahzah/IECore.git ThirdParty/IEcore
+    git submodule add https://github.com/Interactive-Echoes/IECore.git ThirdParty/IEcore
     git submodule init .
     ```
 
@@ -121,7 +121,7 @@ To integrate the built IECore library into your application:
 
 ## Code Example
 
-You can find this same example file here [IECoreExample](https://github.com/mozahzah/IECore/blob/master/Examples/main.cpp)
+You can find this same example file here [IECoreExample](https://github.com/Interactive-Echoes/IECore/blob/master/Examples/main.cpp)
 
 ### Simple Demo App Class
 In a simple demo app class, ensure that you instantiate `IERenderer`. In this example, we use `IERenderer_Vulkan`.  
