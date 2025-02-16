@@ -23,6 +23,8 @@ FreeType is available via both apt and dnf package managers. To install it, foll
 
 ## Installing Glfw
 
+#DEPRECATED see Compiling GLFW3
+
 GLFW3 is available through both the apt and dnf package managers. To install it, follow these steps:
 
 1. Install GLFW3:   
