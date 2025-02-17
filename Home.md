@@ -8,7 +8,8 @@
 
 # Welcome to the IECore Wiki!
 
-**IECore** is a open-source library designed for Windows and macOS applications that leverages ImGui as its user interface. The library includes an abstracted renderer class, robust logging and assertion features, as well as useful utilities and ImGui extension logic.  
+**IECore** is a open-source library designed for Linux, Windows and macOS applications that leverages ImGui as its user interface.  
+The library includes an abstracted renderer class, robust logging and assertion features, as well as useful utilities and ImGui extension logic.  
 Currently, only Vulkan is implemented as a rendering backend, but support for additional backends will be added in the future.
 
 ***
@@ -24,7 +25,7 @@ To compile IECore, the Vulkan SDK must be installed. For Linux, Windows and macO
 
 Test if Vulkan is Properly Installed:
 To test the installation, open PowerShell and run the following command: 
-```bat
+```sh
 vulkaninfo
 ```
 If this command runs successfully, then Vulkan is properly installed and you are good to go.
@@ -32,11 +33,25 @@ If this command runs successfully, then Vulkan is properly installed and you are
 > [!IMPORTANT]
 > After the installation is complete, ensure that the Vulkan SDK bin directory is added to the PATH system environment variable. Additionally, make sure that the VK_SDK_PATH and VULKAN_SDK environment variables are properly defined.
 
-### Setting Up Dependencies
+### Compiling glfw
 
-- [Linux Setup Guide](https://github.com/Interactive-Echoes/IECore/wiki/Linux)  
-- [macOS Setup Guide](https://github.com/Interactive-Echoes/IECore/wiki/macOS)  
-- [Windows Setup Guide](https://github.com/Interactive-Echoes/IECore/wiki/Windows)  
+The C/C++ development environments for Windows and macOS come with all necessary dependencies for compiling GLFW, but on Linux you will need a few extra packages.
+
+#### RHEL Based (Fedora)
+
+On Red Hat and derivatives like Fedora you will need the libXcursor-devel, libXi-devel, libXinerama-devel and libXrandr-devel packages to compile for X11. These will pull in all other dependencies.
+
+```sh
+sudo dnf install libXcursor-devel libXi-devel libXinerama-devel libXrandr-devel
+```
+
+#### Debian Based (Ubuntu)
+
+On Debian and derivatives like Ubuntu the xorg-dev meta-package to compile for X11.
+
+```sh
+sudo apt install xorg-dev
+```
 
 ***
 
@@ -44,33 +59,33 @@ If this command runs successfully, then Vulkan is properly installed and you are
 
 Launch your preferred terminal and navigate to a empty working directory.  
 Clone IECore to the working directory. 
-```bat   
+```sh   
 git clone https://github.com/Interactive-Echoes/IECore.git
 cd IECore
 ```
 IECore uses CMake as its build system. To get started, ensure you have CMake installed and follow these steps:
 
 1. **Make sure IECore and all of its submodules are synced:**  
-    ```bat
+    ```sh
     git submodule update --init --recursive .
     git pull --recurse
     ```
 
 2. **Generate Build Files:**  
-    ```bat
-    cmake -S . -B ./build
+    ```sh
+    cmake -S . -B ./build -DCMAKE_BUILD_TYPE=Release
     ```
     This command creates a `./build` directory where all the CMake-generated files will be placed.
 
 3. **Build IECore:**  
-    ```bat
+    ```sh
     cmake --build ./build
     ```
     After building, you can find the executable and library dependencies in the `./build/bin` directory including `IECore`.
 
 4. **Run the Example:**  
     Locate and double-click `IECoreExample` in the `./build/bin/` or `./build/bin/<config>` directory or run 
-    ```bat
+    ```sh
     ./build/bin/IECoreExample
     :: ./build/bin/Debug/IECoreExample
     :: ./build/bin/Release/IECoreExample
@@ -83,7 +98,7 @@ To integrate the built IECore library into your application:
 
 1. **Include IECore in Your Project:**  
     Add the IECore directory to your application's project directory or if your application is using Git simply call:
-    ```bat
+    ```sh
     git submodule add https://github.com/Interactive-Echoes/IECore.git ThirdParty/IEcore
     git submodule update --init --recursive
     ```
@@ -95,13 +110,13 @@ To integrate the built IECore library into your application:
     # Example: add_subdirectory(ThirdParty/IEcore)
     target_link_libraries(<your-target> PUBLIC IECore)
     ```
-    Alternatively, you can link against the library using other methods if preferred.
 
-3. **Build IECore:**  
-    Make sure `IECore` is in the expected directory.
+    And add IECore directory to your includes
+    ```cmake
+    target_include_directories(<your-target> PUBLIC <path_to_IEcore>)
+    ```
 
 3. **Verify Integration:**  
-    Add IECore directory to your includes
     Include the `IECore.h` file in your application and verify the integration by compiling with:
     ```cpp
     #include "IECore.h"
@@ -159,7 +174,7 @@ private:
 #### Main Function Setup
 In your main function or entry point, ensure you:
 
-1. Initialize IERenderer via `IERenderer::Initialize()`.
+1. Initialize IERenderer via `IERenderer::Initialize(std::string("DemoApp"))`.
 2. Create an ImGui context.
 3. Call `IERenderer::PostImGuiContextCreated()`.
 
