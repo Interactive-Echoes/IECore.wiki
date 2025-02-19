@@ -50,8 +50,7 @@ sudo dnf install libXcursor-devel libXi-devel libXinerama-devel libXrandr-devel
 On Debian and derivatives like Ubuntu the xorg-dev meta-package to compile for X11.
 
 ```sh
-sudo apt install xorg-dev
-sudo apt install libglib2.0-dev
+sudo apt install xorg-dev libglib2.0-dev
 ```
 
 ***
