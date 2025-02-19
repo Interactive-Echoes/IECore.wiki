@@ -42,7 +42,7 @@ The C/C++ development environments for Windows and macOS come with all necessary
 On Red Hat and derivatives like Fedora you will need the libXcursor-devel, libXi-devel, libXinerama-devel and libXrandr-devel packages to compile for X11. These will pull in all other dependencies.
 
 ```sh
-sudo dnf install libXcursor-devel libXi-devel libXinerama-devel libXrandr-devel
+sudo dnf install libXcursor-devel libXi-devel libXinerama-devel libXrandr-devel glib2-devel
 ```
 
 #### Debian Based (Ubuntu)
