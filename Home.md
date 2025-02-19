@@ -51,6 +51,7 @@ On Debian and derivatives like Ubuntu the xorg-dev meta-package to compile for X
 
 ```sh
 sudo apt install xorg-dev
+sudo apt install libglib2.0-dev
 ```
 
 ***
