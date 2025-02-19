@@ -33,24 +33,24 @@ If this command runs successfully, then Vulkan is properly installed and you are
 > [!IMPORTANT]
 > After the installation is complete, ensure that the Vulkan SDK bin directory is added to the PATH system environment variable. Additionally, make sure that the VK_SDK_PATH and VULKAN_SDK environment variables are properly defined.
 
-### Compiling glfw
+### Compiling IECore
 
-The C/C++ development environments for Windows and macOS come with all necessary dependencies for compiling GLFW, but on Linux you will need a few extra packages.
+The C/C++ development environments for Windows and macOS come with all necessary dependencies for compiling GLFW and IECore, but on Linux you will need a few extra packages.
 
 #### RHEL Based (Fedora)
 
-On Red Hat and derivatives like Fedora you will need the libXcursor-devel, libXi-devel, libXinerama-devel and libXrandr-devel packages to compile for X11. These will pull in all other dependencies.
+On Red Hat and derivatives like Fedora:
 
 ```sh
-sudo dnf install libXcursor-devel libXi-devel libXinerama-devel libXrandr-devel glib2-devel
+sudo dnf install libXcursor-devel libXi-devel libXinerama-devel libXrandr-devel glib2-devel libnotify-devel
 ```
 
 #### Debian Based (Ubuntu)
 
-On Debian and derivatives like Ubuntu the xorg-dev meta-package to compile for X11.
+On Debian and derivatives like Ubuntu:
 
 ```sh
-sudo apt install xorg-dev libglib2.0-dev
+sudo apt install xorg-dev libglib2.0-dev libnotify-dev
 ```
 
 ***
